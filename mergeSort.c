@@ -1,7 +1,12 @@
-#include "mergeSort.h"
+#include "sorts.h"
 #include <stdio.h>
 #include <stdlib.h>
 #include "utilities.h"
+
+/*
+Divide o vetor em partes menores até que elas sejam unitárias (ordenadas)
+Depois une as partes ordenadas
+*/
 
 void merge_sort(int array[], int tam, DATA* dados){
 

@@ -1,4 +1,4 @@
-#include "radixSort.h"
+#include "sorts.h"
 #include <stdio.h>
 #include <stdlib.h>
 

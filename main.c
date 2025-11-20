@@ -4,17 +4,7 @@
 #include <stdbool.h>
 #include <time.h>
 #include "utilities.h"
-#include "bubbleSort.h"
-#include "selectionSort.h"
-#include "insertionSort.h"
-#include "shellSort.h"
-#include "quickSort.h"
-#include "heapSort.h"
-#include "mergeSort.h"
-#include "contagemMenores.h"
-#include "countingSort.h"
-#include "countingSortStable.h"
-#include "radixSort.h"
+#include "sorts.h"
 
 bool salvar_saida(int array[], int caso_teste, int tam){
     char n_do_teste[5];
@@ -85,12 +75,11 @@ int main(){
 
     int* array = ler_vetor(tam);
     
-    // Altere bubble pelo algorítimo de ordenação desejado
     // OBS: Para o quick sort é necessário inicializar o início como 0 e o fim como tam-1
-    DATA* dados = data_init("radix sort");
+    DATA* dados = data_init("bubble sort"); // Altere o nome
     clock_t i_clock, f_clock;
     i_clock = clock();
-    radix_sort(array, tam, dados);
+    bubble_sort(array, tam, dados); // Altere essa função para o algoritimo desejado
     f_clock = clock();
     dados->tempo = ((double)(f_clock-i_clock))/CLOCKS_PER_SEC;
 

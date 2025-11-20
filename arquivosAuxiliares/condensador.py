@@ -1,3 +1,8 @@
+'''
+Esse código tem como objetivo condensar a tabela bruta,
+unindo os 8 vetores desordenados de cada linha em uma única linha com a média dos resultados
+'''
+
 import pandas as pd
 
 tabela = pd.read_csv("resultados.csv")

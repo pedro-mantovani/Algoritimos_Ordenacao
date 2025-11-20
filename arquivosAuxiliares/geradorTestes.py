@@ -1,3 +1,11 @@
+'''
+Esse código tem como objetivo gerar casos teste no seguinte formato:
+Número do caso teste
+Número de casos teste
+Valores desordenados
+OBS: É importante relacionar o vetor com seu caso teste para facilitar a análise dos resultados
+'''
+
 import random as rd
 
 for teste in range(38, 39):

@@ -1,4 +1,4 @@
-#include "countingSort.h"
+#include "sorts.h"
 #include "utilities.h"
 #include <stdio.h>
 #include <stdlib.h>
